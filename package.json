@@ -1,0 +1,35 @@
+{
+  "name": "@ajeto/pkce-flow",
+  "version": "1.0.0",
+  "description": "Test projekt til gennemgang af OAuth2 (authorization code flow med pkce)",
+  "keywords": [
+    "pkce",
+    "oauth2",
+    "authentication",
+    "keycloak"
+  ],
+  "homepage": "https://github.com/mne-ajeto/pkce-flow#readme",
+  "bugs": {
+    "url": "https://github.com/mne-ajeto/pkce-flow/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mne-ajeto/pkce-flow.git"
+  },
+  "license": "ISC",
+  "author": "Mick Neupart",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "workspaces": [
+    "packages/frontend",
+    "packages/backend",
+    "packages/bff",
+    "packages/mock-idp"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
